@@ -12,9 +12,10 @@ class Solution {
 
         //right product
         int right_pro=1;
-        for(int i=len-1;i>=0;i--){
+        for(int i=len-1;i>=0;){
             ans[i]=ans[i]*right_pro;
             right_pro=right_pro*nums[i];
+            i--;
         }
         return ans;
     }
