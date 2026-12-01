@@ -5,9 +5,10 @@ class Solution {
         int left_pro=1;
         int len=nums.length;
         int[] ans = new int[len];
-        for(int i=0;i<len;i++){
+        for(int i=0;i<len;){
             ans[i] = left_pro;
             left_pro=left_pro*nums[i];
+            i++;
         }
 
         //right product
