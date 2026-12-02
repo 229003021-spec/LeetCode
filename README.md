@@ -19,8 +19,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/229003021-spec/LeetCode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/229003021-spec/LeetCode/tree/master/0238-product-of-array-except-self) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
