@@ -15,9 +15,9 @@ class Solution {
                 if(min_index<i){
                 max = prices[i];
                 max_index = i;
-                int dif = max-min;
-                if(dif>max_prof)
-                    max_prof = dif;
+                // int dif = max-min;
+                if(max-min>max_prof)
+                    max_prof = max-min;
                 }
             }
         }
