@@ -7,14 +7,12 @@ class Solution {
         int max_prof = max-min;
         for(int i=1;i<prices.length;i++){
             if(prices[i]<min ){
-                min = prices[i];
-                min_index = i;
+                min = prices[i];min_index = i;
 
             }
             else if(prices[i]>=max || prices[i]>= min){
                 if(min_index<i){
-                max = prices[i];
-                max_index = i;
+                max = prices[i];max_index = i;
                 // int dif = max-min;
                 if(max-min>max_prof)
                     max_prof = max-min;
