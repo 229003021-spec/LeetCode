@@ -38,8 +38,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0859-buddy-strings](https://github.com/229003021-spec/LeetCode/tree/master/0859-buddy-strings) |
+| [0299-bulls-and-cows](https://github.com/229003021-spec/LeetCode/tree/master/0299-bulls-and-cows) |
 ## String
 |  |
 | ------- |
 | [0859-buddy-strings](https://github.com/229003021-spec/LeetCode/tree/master/0859-buddy-strings) |
+| [0299-bulls-and-cows](https://github.com/229003021-spec/LeetCode/tree/master/0299-bulls-and-cows) |
+## Counting
+|  |
+| ------- |
+| [0299-bulls-and-cows](https://github.com/229003021-spec/LeetCode/tree/master/0299-bulls-and-cows) |
 <!---LeetCode Topics End-->
