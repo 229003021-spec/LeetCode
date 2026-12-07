@@ -34,4 +34,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
+## Hash Table
+|  |
+| ------- |
+| [0859-buddy-strings](https://github.com/229003021-spec/LeetCode/tree/master/0859-buddy-strings) |
+## String
+|  |
+| ------- |
+| [0859-buddy-strings](https://github.com/229003021-spec/LeetCode/tree/master/0859-buddy-strings) |
 <!---LeetCode Topics End-->
