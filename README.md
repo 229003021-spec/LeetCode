@@ -27,10 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/229003021-spec/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [2485-find-the-pivot-integer](https://github.com/229003021-spec/LeetCode/tree/master/2485-find-the-pivot-integer) |
 ## Math
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
+| [2485-find-the-pivot-integer](https://github.com/229003021-spec/LeetCode/tree/master/2485-find-the-pivot-integer) |
 ## Memoization
 |  |
 | ------- |
