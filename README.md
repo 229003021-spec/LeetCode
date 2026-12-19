@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/229003021-spec/LeetCode/tree/master/0053-maximum-subarray) |
 | [0238-product-of-array-except-self](https://github.com/229003021-spec/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/229003021-spec/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/229003021-spec/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0299-bulls-and-cows](https://github.com/229003021-spec/LeetCode/tree/master/0299-bulls-and-cows) |
+## Sorting
+|  |
+| ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/229003021-spec/LeetCode/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 <!---LeetCode Topics End-->
