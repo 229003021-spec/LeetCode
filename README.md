@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/229003021-spec/LeetCode/tree/master/0070-climbing-stairs) |
 | [2485-find-the-pivot-integer](https://github.com/229003021-spec/LeetCode/tree/master/2485-find-the-pivot-integer) |
+| [0009-palindrome-number](https://github.com/229003021-spec/LeetCode/tree/master/0009-palindrome-number) |
 ## Memoization
 |  |
 | ------- |
